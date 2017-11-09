@@ -9,6 +9,6 @@ PyWPS chain
 How test
 ========
 
-http://localhost:5000/wps?request=describeprocess&service=WPS&identifier=DbTest
+http://localhost:5000/wps?request=describeprocess&service=WPS&identifier=DbTest&version=1.0.0
 
 http://localhost:5000/wps?request=execute&service=WPS&identifier=DbTest&version=1.0.0&datainputs=dbname=pisl_bp;poly_in=@xlink:href=http://rain.fsv.cvut.cz/geodata/test.gml;buffer=10
