@@ -13,6 +13,10 @@ http://localhost:5000/wps?request=describeprocess&service=WPS&identifier=DbTest&
 
 http://localhost:5000/wps?request=execute&service=WPS&identifier=DbTest&version=1.0.0&datainputs=dbname=pisl_bp;poly_in=@xlink:href=http://rain.fsv.cvut.cz/geodata/test.gml;buffer=10
 
+Process-no-output:
+
+http://127.0.0.1:5000/wps?service=wps&&version=1.0.0&request=execute&identifier=process-no-output&datainputs=name=xxx
+
 Process-two-outputs (with local data):
 
 http://127.0.0.1:5000/wps?service=wps&&version=1.0.0&request=execute&identifier=process-two-outputs&datainputs=db_section=db;poly_in=@xlink:href=http://127.0.0.1:5000/static/data/points.gml;buffer=10
